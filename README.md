@@ -1,16 +1,16 @@
-# React + Vite
+# ⚛️ Project: Simple Counter & Name Swap (React + useState)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a simple project designed to practice using the essential **`useState` Hook** in React, which is fundamental for managing state within functional components.
 
-Currently, two official plugins are available:
+The application demonstrates how to use `useState` to:
+1.  Control and display a primary state variable (the name).
+2.  Control the value of a form component (the input field).
+3.  Implement state update logic based on user input.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **React** (Vite)
+* **JavaScript (ES6+)**
+* **CSS** (Basic styling for polish)
